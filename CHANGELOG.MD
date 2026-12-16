@@ -1,5 +1,10 @@
 # Change Log
 
+## [4.22.0]
+
+### Changes
+- Bump `UnityAdsSDK` to `4.22.0` on `Android` & `iOS`
+
 ## [4.21.0]
 
 ### Changes
